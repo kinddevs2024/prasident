@@ -100,7 +100,7 @@ function Team() {
             </p>
             <Button
               size="lg"
-              onClick={() => navigate("/booking")}
+              onClick={() => window.open('https://n811963.alteg.io/select-city/572/select-branch?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn9IGpiKBXzCOPmXCXV2DJVyNwvgwLmcvkPWpaiMyW-dmMTzkqtz1i1Ku9JPQ_aem_4VPt-tcAs66r-VCkvqKEwA&o=', '_blank')}
               className="luxury-button w-full sm:w-auto px-5 sm:px-6 md:px-8 py-2.5 sm:py-3 md:py-4"
               aria-label="Book an appointment">
               VAQT BELGILASH
@@ -121,10 +121,10 @@ function Team() {
 
       {/* Our Barbers Section */}
       <section
-        className="w-full bg-luxury-emerald py-8 sm:py-10 md:py-12 lg:py-16"
+        className="w-full bg-white py-8 sm:py-10 md:py-12 lg:py-16"
         data-aos="fade-up">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px]">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-white text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-black text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
             Bizning Barberlarimiz
           </h2>
 
@@ -174,13 +174,13 @@ function Team() {
                       />
                     </div>
                   )}
-                  <h3 className="text-base sm:text-lg md:text-xl font-bold text-luxury-white mb-1 uppercase tracking-wide">
+                  <h3 className="text-base sm:text-lg md:text-xl font-bold text-luxury-black mb-1 uppercase tracking-wide">
                     {barberName}
                   </h3>
                   <p className="text-luxury-gold mb-2 sm:mb-3 md:mb-4 text-sm sm:text-base font-medium">
                     {barberRole}
                   </p>
-                  <p className="text-luxury-white text-xs sm:text-sm mb-3 sm:mb-4 md:mb-6 opacity-80">
+                  <p className="text-luxury-black text-xs sm:text-sm mb-3 sm:mb-4 md:mb-6 opacity-80">
                     {barberDescription}
                   </p>
                 </motion.div>
@@ -218,7 +218,7 @@ function Team() {
             <Button
               size="lg"
               variant="outlined"
-              onClick={() => navigate("/booking")}
+              onClick={() => window.open('https://n811963.alteg.io/select-city/572/select-branch?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn9IGpiKBXzCOPmXCXV2DJVyNwvgwLmcvkPWpaiMyW-dmMTzkqtz1i1Ku9JPQ_aem_4VPt-tcAs66r-VCkvqKEwA&o=', '_blank')}
               className="luxury-button w-full xs:w-auto px-5 sm:px-6 md:px-8 py-2.5 sm:py-3 md:py-4"
               aria-label="Book an appointment online">
               Onlayn bron qilish

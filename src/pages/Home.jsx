@@ -266,7 +266,7 @@ function Home() {
     <div>
       <Analytics />
       {/* Hero Section - Full Page */}
-      <section className="w-full h-screen relative overflow-hidden bg-luxury-emerald">
+      <section className="w-full h-screen relative overflow-hidden bg-white">
         {/* Content Container */}
         <div className="relative z-10 h-full max-w-[1440px]  mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[126px] flex flex-col lg:flex-row items-center justify-center lg:justify-between pt-20 sm:pt-[104px] md:pt-[124px] lg:pt-0 gap-4 sm:gap-6 md:gap-8 lg:gap-12">
           {/* Image - First on Mobile, Right on Desktop */}
@@ -293,42 +293,42 @@ function Home() {
             <div className="text-xs sm:text-sm font-semibold text-luxury-gold mb-3 sm:mb-4 tracking-luxury-wide uppercase">
               ДОБРО ПОЖАЛОВАТЬ В PRESIDENTE
             </div>
-            <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-luxury-white mb-2 sm:mb-3 md:mb-4 leading-tight uppercase tracking-luxury">
+            <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-luxury-black mb-2 sm:mb-3 md:mb-4 leading-tight uppercase tracking-luxury">
               {contactInfo.tagline}
             </h1>
-            <p className="text-base xs:text-lg sm:text-xl md:text-2xl text-luxury-white mb-2 sm:mb-3 opacity-90">
+            <p className="text-base xs:text-lg sm:text-xl md:text-2xl text-luxury-black mb-2 sm:mb-3 opacity-90">
               {contactInfo.description}
             </p>
-            <p className="text-sm xs:text-base sm:text-lg md:text-xl text-luxury-white mb-4 sm:mb-6 md:mb-8 opacity-80">
+            <p className="text-sm xs:text-base sm:text-lg md:text-xl text-luxury-black mb-4 sm:mb-6 md:mb-8 opacity-80">
               {contactInfo.subtitle}
             </p>
             <div className="space-y-2 sm:space-y-3 md:space-y-4 mb-6 sm:mb-8 md:mb-10 flex flex-col items-center sm:items-center md:items-start">
-              <div className="flex items-center gap-2 sm:gap-3 text-luxury-white text-sm sm:text-base md:text-lg">
+              <div className="flex items-center gap-2 sm:gap-3 text-luxury-black text-sm sm:text-base md:text-lg">
                 <MapPinIcon
                   className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0 text-luxury-gold"
                   aria-hidden="true"
                 />
-                <span className="break-words text-luxury-white">{contactInfo.address}</span>
+                <span className="break-words text-luxury-black">{contactInfo.address}</span>
               </div>
-              <div className="flex items-center gap-2 sm:gap-3 text-luxury-white text-sm sm:text-base md:text-lg">
+              <div className="flex items-center gap-2 sm:gap-3 text-luxury-black text-sm sm:text-base md:text-lg">
                 <PhoneIcon
                   className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0 text-luxury-gold"
                   aria-hidden="true"
                 />
                 <a
                   href={`tel:${contactInfo.phone}`}
-                  className="hover:text-luxury-gold transition-colors break-all text-luxury-white">
+                  className="hover:text-luxury-gold transition-colors break-all text-luxury-black">
                   {contactInfo.phone}
                 </a>
               </div>
-              <div className="flex items-center gap-2 sm:gap-3 text-luxury-white text-sm sm:text-base md:text-lg">
+              <div className="flex items-center gap-2 sm:gap-3 text-luxury-black text-sm sm:text-base md:text-lg">
                 <EnvelopeIcon
                   className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0 text-luxury-gold"
                   aria-hidden="true"
                 />
                 <a
                   href={`mailto:${contactInfo.email}`}
-                  className="hover:text-luxury-gold transition-colors break-all text-luxury-white">
+                  className="hover:text-luxury-gold transition-colors break-all text-luxury-black">
                   {contactInfo.email}
                 </a>
               </div>
@@ -337,7 +337,7 @@ function Home() {
               <Button
                 size="lg"
                 variant="outlined"
-                onClick={() => navigate("/booking")}
+                onClick={() => window.open('https://n811963.alteg.io/select-city/572/select-branch?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn9IGpiKBXzCOPmXCXV2DJVyNwvgwLmcvkPWpaiMyW-dmMTzkqtz1i1Ku9JPQ_aem_4VPt-tcAs66r-VCkvqKEwA&o=', '_blank')}
                 className="px-6 sm:px-8 md:px-10 py-3 sm:py-4 md:py-5 bg-transparent border-2 border-luxury-gold rounded-luxury font-semibold text-sm sm:text-base md:text-lg text-luxury-gold uppercase tracking-luxury hover:bg-luxury-gold hover:text-luxury-black transition-all"
                 aria-label="Book an appointment online">
                 Записаться онлайн
@@ -362,7 +362,7 @@ function Home() {
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px]">
             {loadingServices && (
               <div className="text-center py-8">
-                <p className="text-luxury-white text-lg">Загрузка услуг...</p>
+                <p className="text-luxury-black text-lg">Загрузка услуг...</p>
               </div>
             )}
             <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
@@ -375,7 +375,7 @@ function Home() {
 
         {/* Welcome to the Upscale Barber Studio Section */}
         <section
-          className="w-full bg-luxury-emerald py-8 sm:py-10 md:py-12 lg:py-20"
+          className="w-full bg-white py-8 sm:py-10 md:py-12 lg:py-20"
           data-aos="fade-up">
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px] grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12 items-center">
             <div className="relative order-2 lg:order-1" data-aos="fade-right">
@@ -391,17 +391,17 @@ function Home() {
             <div
               className="luxury-card p-5 sm:p-6 md:p-8 lg:p-12 order-1 lg:order-2"
               data-aos="fade-left">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-luxury-white mb-3 sm:mb-4 md:mb-6 uppercase tracking-luxury">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-luxury-black mb-3 sm:mb-4 md:mb-6 uppercase tracking-luxury">
                 Традиционное барберское искусство
               </h2>
-              <p className="text-luxury-white opacity-90 mb-4 sm:mb-6 md:mb-8 leading-relaxed text-sm sm:text-base">
+              <p className="text-luxury-black opacity-90 mb-4 sm:mb-6 md:mb-8 leading-relaxed text-sm sm:text-base">
                 Presidente Traditional Barbershop — это место, где встречаются классические техники
                 и современный стиль. Наши мастера владеют традиционными методами стрижки и бритья,
                 передавая вековые традиции барберского искусства каждому клиенту.
               </p>
               <Button
                 size="lg"
-                onClick={() => navigate("/booking")}
+                onClick={() => window.open('https://n811963.alteg.io/select-city/572/select-branch?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn9IGpiKBXzCOPmXCXV2DJVyNwvgwLmcvkPWpaiMyW-dmMTzkqtz1i1Ku9JPQ_aem_4VPt-tcAs66r-VCkvqKEwA&o=', '_blank')}
                 className="luxury-button w-full sm:w-auto px-5 sm:px-6 md:px-8 py-2.5 sm:py-3 md:py-4"
                 aria-label="Book an appointment online">
                 Записаться онлайн
@@ -469,17 +469,17 @@ function Home() {
 
         {/* Why Choose Us & Working Hours Section */}
         <section
-          className="w-full bg-luxury-emerald py-8 sm:py-10 md:py-12 lg:py-20 relative"
+          className="w-full bg-white py-8 sm:py-10 md:py-12 lg:py-20 relative"
           data-aos="fade-up">
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px] grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
-            <div className="text-luxury-white relative z-10" data-aos="fade-right">
+            <div className="text-luxury-black relative z-10" data-aos="fade-right">
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 sm:mb-4 uppercase tracking-luxury">
                 {getTranslation(language, "home.whyChooseUs")}
               </h2>
-              <p className="text-sm sm:text-base md:text-lg mb-4 sm:mb-6 opacity-90 text-luxury-white">
+              <p className="text-sm sm:text-base md:text-lg mb-4 sm:mb-6 opacity-90 text-luxury-black">
                 {getTranslation(language, "home.whyChooseUsDesc").replace("{tagline}", contactInfo.tagline)}
               </p>
-              <ul className="space-y-2 sm:space-y-3 list-disc list-inside text-sm sm:text-base text-luxury-white pl-4">
+              <ul className="space-y-2 sm:space-y-3 list-disc list-inside text-sm sm:text-base text-luxury-black pl-4">
                 {translatedWhyChooseUs.map((reason, i) => (
                   <li key={i} className="opacity-90">{reason}</li>
                 ))}
@@ -488,7 +488,7 @@ function Home() {
             <div
               className="luxury-card p-5 sm:p-6 md:p-8 relative z-10"
               data-aos="fade-left">
-              <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-luxury-white mb-4 sm:mb-6 uppercase tracking-luxury">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-luxury-black mb-4 sm:mb-6 uppercase tracking-luxury">
                 {getTranslation(language, "home.workingHours")}
               </h2>
               <div className="space-y-2 sm:space-y-3 mb-4 sm:mb-6 md:mb-8">
@@ -508,7 +508,7 @@ function Home() {
                   return (
                     <div
                       key={i}
-                      className="text-luxury-white font-medium text-sm sm:text-base border-b border-luxury-gold border-opacity-30 pb-2">
+                      className="text-luxury-black font-medium text-sm sm:text-base border-b border-luxury-gold border-opacity-30 pb-2">
                       {translatedDay} {schedule.hours}
                     </div>
                   );
@@ -517,7 +517,7 @@ function Home() {
               <Button
                 size="lg"
                 variant="outlined"
-                onClick={() => navigate("/booking")}
+                onClick={() => window.open('https://n811963.alteg.io/select-city/572/select-branch?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn9IGpiKBXzCOPmXCXV2DJVyNwvgwLmcvkPWpaiMyW-dmMTzkqtz1i1Ku9JPQ_aem_4VPt-tcAs66r-VCkvqKEwA&o=', '_blank')}
                 className="luxury-button w-full px-5 sm:px-6 md:px-8 py-2.5 sm:py-3 md:py-4"
                 aria-label="Book an appointment online">
                 {getTranslation(language, "nav.booking")}
@@ -539,7 +539,7 @@ function Home() {
               <Button
                 size="lg"
                 variant="outlined"
-                onClick={() => navigate("/booking")}
+                onClick={() => window.open('https://n811963.alteg.io/select-city/572/select-branch?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn9IGpiKBXzCOPmXCXV2DJVyNwvgwLmcvkPWpaiMyW-dmMTzkqtz1i1Ku9JPQ_aem_4VPt-tcAs66r-VCkvqKEwA&o=', '_blank')}
                 className="luxury-button w-full sm:w-auto px-5 sm:px-6 md:px-8 py-2.5 sm:py-3 md:py-4"
                 aria-label="Book an appointment online">
                 Записаться онлайн
@@ -560,10 +560,10 @@ function Home() {
 
         {/* 360° BARBER SHOP Section */}
         <section
-          className="w-full bg-luxury-emerald py-8 sm:py-10 md:py-12 lg:py-20"
+          className="w-full bg-white py-8 sm:py-10 md:py-12 lg:py-20"
           data-aos="fade-up">
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px]">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-white text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-black text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
               НАШ БАРБЕРШОП
             </h2>
             <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 md:gap-6">
@@ -600,15 +600,15 @@ function Home() {
 
         {/* People Comments Section */}
         <section
-          className="w-full bg-luxury-emerald py-8 sm:py-10 md:py-12 lg:py-20"
+          className="w-full bg-white py-8 sm:py-10 md:py-12 lg:py-20"
           data-aos="fade-up">
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px]">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-white text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-black text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
               Отзывы клиентов
             </h2>
             {loadingComments ? (
               <div className="text-center py-8">
-                <p className="text-luxury-white text-lg">Загрузка отзывов...</p>
+                <p className="text-luxury-black text-lg">Загрузка отзывов...</p>
               </div>
             ) : comments.length > 0 ? (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 md:gap-8">
@@ -631,11 +631,11 @@ function Home() {
                     </svg>
                     <div className="flex items-center gap-3 sm:gap-4 mt-5 sm:mt-6 md:mt-8 mb-3 sm:mb-4">
                       <div className="w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 bg-luxury-gold rounded-full flex-shrink-0"></div>
-                      <h3 className="text-lg sm:text-xl font-bold text-luxury-white uppercase tracking-wide">
+                      <h3 className="text-lg sm:text-xl font-bold text-luxury-black uppercase tracking-wide">
                         {comment.name}
                       </h3>
                     </div>
-                    <p className="text-luxury-white opacity-90 text-sm sm:text-base">
+                    <p className="text-luxury-black opacity-90 text-sm sm:text-base">
                       {comment.text}
                     </p>
                   </motion.div>
@@ -643,7 +643,7 @@ function Home() {
               </div>
             ) : (
               <div className="text-center py-8">
-                <p className="text-luxury-white text-lg opacity-70">
+                <p className="text-luxury-black text-lg opacity-70">
                   Пока нет отзывов
                 </p>
               </div>

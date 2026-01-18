@@ -1,14 +1,12 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Button } from '@material-tailwind/react'
-import { useNavigate } from 'react-router-dom'
 
 function ServiceCard({ service, index }) {
-  const navigate = useNavigate()
   const [imageError, setImageError] = useState(false)
 
   const handleServiceClick = () => {
-    navigate('/booking')
+    window.open('https://n811963.alteg.io/select-city/572/select-branch?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn9IGpiKBXzCOPmXCXV2DJVyNwvgwLmcvkPWpaiMyW-dmMTzkqtz1i1Ku9JPQ_aem_4VPt-tcAs66r-VCkvqKEwA&o=', '_blank')
   }
   // Icon mapping based on service type
   const getIcon = () => {

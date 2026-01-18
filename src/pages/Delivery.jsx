@@ -6,19 +6,19 @@ import Footer from "../components/Footer";
 
 function Delivery() {
   return (
-    <div className="pt-16 sm:pt-20 md:pt-[92px] min-h-screen bg-luxury-emerald">
+    <div className="pt-16 sm:pt-20 md:pt-[92px] min-h-screen bg-white">
       <section className="w-full py-8 sm:py-10 md:py-12 lg:py-16">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px]">
           <div className="max-w-2xl mx-auto">
             {/* Header */}
             <div className="text-center mb-8 sm:mb-12" data-aos="fade-down">
-              <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-bold text-luxury-white mb-2 uppercase tracking-luxury">
+              <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-bold text-luxury-black mb-2 uppercase tracking-luxury">
                 {contactInfo.tagline}
               </h1>
-              <p className="text-luxury-white opacity-90 text-base sm:text-lg mb-2">
+              <p className="text-luxury-black opacity-90 text-base sm:text-lg mb-2">
                 {contactInfo.description}
               </p>
-              <p className="text-luxury-white opacity-80 text-sm sm:text-base">
+              <p className="text-luxury-black opacity-80 text-sm sm:text-base">
                 {contactInfo.subtitle}
               </p>
             </div>
@@ -47,10 +47,10 @@ function Delivery() {
 
                 {/* Content */}
                 <div className="flex-1 text-center sm:text-left">
-                  <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-luxury-white mb-2 uppercase tracking-wide">
+                  <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-luxury-black mb-2 uppercase tracking-wide">
                     Instagram
                   </h2>
-                  <p className="text-luxury-white opacity-80 text-sm sm:text-base mb-3">
+                  <p className="text-luxury-black opacity-80 text-sm sm:text-base mb-3">
                     Следите за нами в Instagram для последних обновлений, фотографий и специальных предложений
                   </p>
                     <div className="flex items-center justify-center sm:justify-start gap-2 text-luxury-gold font-semibold text-sm sm:text-base">

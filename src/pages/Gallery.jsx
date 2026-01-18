@@ -43,10 +43,10 @@ function Gallery() {
     <div className="pt-16 sm:pt-20 md:pt-[92px]">
       {/* Experience Section */}
       <section
-        className="w-full bg-luxury-emerald py-8 sm:py-10 md:py-12 lg:py-16"
+        className="w-full bg-white py-8 sm:py-10 md:py-12 lg:py-16"
         data-aos="fade-up">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[127px]">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-white text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-luxury-black text-center mb-6 sm:mb-8 md:mb-12 uppercase tracking-luxury">
             GALLERY
           </h2>
           <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6 mb-8">

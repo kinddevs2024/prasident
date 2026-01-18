@@ -10,19 +10,21 @@ export default withMT({
   theme: {
     extend: {
       colors: {
-        // Luxury Italian Barbershop Palette
-        'luxury-black': '#0E0E0E',
-        'luxury-graphite': '#121212',
-        'luxury-emerald': '#0F3D2E',
-        'luxury-emerald-light': '#124734',
-        'luxury-gold': '#C9A24D',
-        'luxury-leather': '#3A2F2F',
-        'luxury-white': '#EDEDED',
+        // Elegant Italian Barbershop Palette (White Background)
+        'luxury-black': '#1A1A1A', // Deep black for text and accents
+        'luxury-graphite': '#2C2C2C', // Dark grey for cards and sections
+        'luxury-emerald': '#2C5530', // Italian dark green
+        'luxury-emerald-light': '#3D6B42', // Lighter Italian green
+        'luxury-gold': '#D4AF37', // Elegant Italian gold
+        'luxury-leather': '#3E2723', // Rich brown leather
+        'luxury-white': '#FFFFFF', // Pure white background
+        'luxury-cream': '#F5F5DC', // Cream for subtle accents
+        'luxury-ivory': '#FFFEF7', // Ivory for soft backgrounds
         // Legacy names for backward compatibility
-        'barber-gold': '#C9A24D',
-        'barber-olive': '#124734',
-        'barber-dark': '#0E0E0E',
-        'barber-light': '#EDEDED',
+        'barber-gold': '#D4AF37',
+        'barber-olive': '#2C5530',
+        'barber-dark': '#1A1A1A',
+        'barber-light': '#FFFFFF',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],

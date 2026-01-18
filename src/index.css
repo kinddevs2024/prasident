@@ -13,14 +13,14 @@
   
   html {
     scroll-behavior: smooth;
-    background-color: #0E0E0E;
+    background-color: #FFFFFF;
   }
   
   body {
     @apply m-0 min-h-screen font-sans antialiased;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background-color: #0E0E0E;
-    color: #EDEDED;
+    background-color: #FFFFFF;
+    color: #1A1A1A;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -54,8 +54,8 @@
   
   /* Luxury card styling */
   .luxury-card {
-    @apply bg-luxury-graphite border border-luxury-gold rounded-luxury;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    @apply bg-white border border-luxury-gold rounded-luxury;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   }
   
   /* Luxury button styling */
@@ -65,7 +65,7 @@
   }
   
   .luxury-button:hover {
-    @apply bg-luxury-gold text-luxury-black;
+    @apply bg-luxury-gold text-luxury-white;
   }
   
   /* Subtle animations */
